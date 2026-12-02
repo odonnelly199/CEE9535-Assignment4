@@ -1,0 +1,9 @@
+name: a4
+channels: [conda-forge]
+dependencies:
+  - python=3.12
+  - numpy>=1.26
+  - pandas>=2.1
+  - scipy>=1.11
+  - matplotlib>=3.8
+  # add what your route needs (cdsapi, earthengine-api) and pin the versions you ran with before you tag

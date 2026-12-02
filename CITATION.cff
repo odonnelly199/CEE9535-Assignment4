@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this repository, cite it as below, and cite the data as stated in DATA_CARD.md."
+title: "CEE 9535 Assignment 4 starter repository (Nith basin Daymet against London CS)"
+authors:
+  - family-names: "Najafi"
+    given-names: "Reza"
+version: 1.0
+date-released: 2026-12-02
+url: "https://github.com/Western-HydroClimEX/cee9535-assignment4-starter"

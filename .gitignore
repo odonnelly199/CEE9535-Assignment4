@@ -1,0 +1,11 @@
+data/processed/
+*.nc
+*.grib
+*.zip
+.ipynb_checkpoints/
+__pycache__/
+.Rhistory
+.RData
+renv/library/
+.env
+.cdsapirc
