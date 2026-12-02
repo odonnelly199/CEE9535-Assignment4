@@ -9,3 +9,8 @@ __pycache__/
 renv/library/
 .env
 .cdsapirc
+
+# Local development files
+A4_Working.ipynb
+.venv/
+venv/

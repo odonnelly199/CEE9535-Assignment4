@@ -1,9 +1,10 @@
 cff-version: 1.2.0
-message: "If you use this repository, cite it as below, and cite the data as stated in DATA_CARD.md."
-title: "CEE 9535 Assignment 4 starter repository (Nith basin Daymet against London CS)"
+message: "If you use this repository, please cite it as below and cite the datasets as described in DATA_CARD.md."
+title: "Comparison of Daymet and ECCC Daily Precipitation at London International Airport, 1980-2001"
 authors:
-  - family-names: "Najafi"
-    given-names: "Reza"
-version: 1.0
+  - family-names: "Donnelly"
+    given-names: "Owen"
+version: "1.0"
 date-released: 2026-12-02
-url: "https://github.com/Western-HydroClimEX/cee9535-assignment4-starter"
+license: MIT
+repository-code: "https://github.com/odonnelly199/CEE9535-Assignment4"
