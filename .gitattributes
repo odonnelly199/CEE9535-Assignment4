@@ -1,2 +1,5 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Preserve original downloaded data byte-for-byte
+data/raw/** -text
