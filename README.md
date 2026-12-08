@@ -13,10 +13,11 @@ and long-term trends in southern Ontario. This supports a
 hydroclimate research project investigating precipitation,
 lake levels and waves near Port Stanley, Ontario.
 
-Data were retrieved for 1980-2002. Following quality control
-and annual completeness screening, the common analysis
-period is 1980-2001, comprising 22 eligible years and
-8,007 paired daily observations.
+Data were retrieved for 1980–2002. Following quality control and annual 
+completeness screening, the common analysis period is 1980–2001, comprising
+ 22 eligible years and 8,007 paired daily observations. The year 2002 was
+ excluded because the ECCC station record did not meet the minimum requirement
+ of 90% valid daily observations.
 
 This repository was adapted from CEE 9535
 Assignment 4 starter repository.
@@ -114,17 +115,17 @@ The workflow automatically generates the following files.
 | `results/annual_maxima.csv` | Annual maximum daily precipitation for both datasets. |
 | `results/paired_daily.csv` | Quality-controlled and aligned daily precipitation measurements. |
 
-The standalone workflow took 1.81 seconds when tested
-under Python 3.13.5 on the author's Windows 11 computer.
-A runtime of approximately 2-5 seconds is expected on
-a typical computer, excluding environment installation
-and optional data retrieval.
+The complete workflow took 5.36 seconds when tested using Python 3.12.10 on the
+author's Windows 11 computer. The execution time is reported automatically at 
+the end of each run and may vary depending on hardware and execution conditions.
+This excludes environment installation and optional data retrieval.
 
 Successful execution ends with:
 
-```text
 All automated checks passed.
-```
+Figures saved to: ...
+Results saved to: ...
+Total execution time: X.XX seconds
 
 ## 4. Expected results
 
